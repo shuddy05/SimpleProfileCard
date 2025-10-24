@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shuddy's Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <article class="profile-card" data-testid="test-profile-card">
+      <div class="card-layout">
+        <aside class="avatar-section">
+          <figure class="avatar-figure">
+            <img
+              id="avatarImage"
+              class="avatar-img"
+              src="image.jpg"
+              alt="Profile picture of Sarah Johnson"
+              data-testid="test-user-avatar"
+            />
+          </figure>
+        </aside>
+
+        <div class="content-section">
+          <header class="profile-header">
+            <h2 class="user-name" data-testid="test-user-name">
+              Ibrahim Moshood Oloyede
+            </h2>
+            <p class="user-bio" data-testid="test-user-bio">
+              Front-end designer and developer dedicated to building accessible,
+              user-focused digital experiences. I’m passionate about combining
+              creativity with clean, functional design to deliver solutions that
+              are both visually engaging and seamlessly intuitive. Skilled in
+              developing dynamic, scalable, and user-accessible web applications
+              with modern tools such as React, JavaScript, and Tailwind CSS.
+            </p>
+            <div class="timestamp">
+              Current Time:
+              <span
+                class="timestamp"
+                data-testid="test-user-time"
+                id="currentTime"
+              ></span>
+            </div>
+          </header>
+
+          <nav class="social-nav" aria-label="Social media links">
+            <ul class="social-links" data-testid="test-user-social-links">
+              <li>
+                <a
+                  href="https://twitter.com/sarahjohnson"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  data-testid="test-user-social-twitter"
+                >
+                  Twitter
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/sarahjohnson"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  data-testid="test-user-social-github"
+                >
+                  GitHub
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://linkedin.com/in/sarahjohnson"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  data-testid="test-user-social-linkedin"
+                >
+                  LinkedIn
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <section class="info-section hobbies-section">
+            <h3 class="section-title">Hobbies & Interests</h3>
+            <ul class="info-list" data-testid="test-user-hobbies">
+              <li>Wathcing Football</li>
+              <li>Learning & Self-Improvement</li>
+              <li>Playing guitar</li>
+              <li>Web Development</li>
+              <li>Wathcing Movies</li>
+              <li>Design & Creativity</li>
+            </ul>
+          </section>
+
+          <section class="info-section dislikes-section">
+            <h3 class="section-title">Dislikes</h3>
+            <ul class="info-list" data-testid="test-user-dislikes">
+              <li>Slow Wifi</li>
+              <li>Poor documentation</li>
+              <li>Technical Frustration</li>
+              <li>Time Mismanagement</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </article>
+    <script src="app.js"></script>
+  </body>
+</html>
