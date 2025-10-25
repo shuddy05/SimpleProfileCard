@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+          <ul class="nav-links">
+            <li>
+              <a href="index.html" class="nav-link" data-page="home">Home</a>
+            </li>
+            <li>
+              <a href="about.html" class="nav-link" data-page="about"
+                >About Me</a
+              >
+            </li>
+            <li>
+              <a href="contact.html" class="nav-link" data-page="contact"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <div class="layout">
+      <div class="container">
+        <div class="header">
+          <h2>Contact Me</h2>
+        </div>
+        <form id="form" class="form">
+          <div class="form-control">
+            <label for="fullname">Full name</label>
+            <input type="text" id="fullname" />
+            <small>Display Error Message</small>
+          </div>
+          <div class="form-control">
+            <label for="email">Email</label>
+            <input type="text" id="email" />
+            <small>Display Error Message</small>
+          </div>
+          <div class="form-control">
+            <label for="contactSubject">Subject *</label>
+            <input
+              type="text"
+              id="subject"
+              data-testid="test-contact-subject"
+            />
+            <small>Display Error Message</small>
+          </div>
+
+          <div class="form-control">
+            <label for="Message">Message *</label>
+            <textarea
+              id="message"
+              data-testid="test-contact-message"
+              aria-required="true"
+              aria-describedby="errorMessage"
+            ></textarea>
+            <small>Display Error Message</small>
+          </div>
+          <button type="submit" id="btn">Submit</button>
+        </form>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
